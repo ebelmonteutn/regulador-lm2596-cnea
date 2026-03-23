@@ -12,5 +12,8 @@ en el reactor RA-1, en colaboración con la CNEA.
 ## Herramientas
 Python · NumPy · Matplotlib · Google Colab
 
+## Presentación
+[6° Workshop de Física Electrónica y Desarrollo Espacial](./presentacion_workshop.pdf)
+
 ## Autores
 Pedro Bruniard, Lucrecia Melián, Enzo Belmonte — UTN FRBA / CNEA RA-1
